@@ -1,0 +1,20 @@
+{
+  "name": "musician-finder",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/web",
+    "apps/mobile",
+    "packages/shared",
+    "backend/server"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=apps/web",
+    "dev:backend": "npm run dev --workspace=backend/server",
+    "build:web": "npm run build --workspace=apps/web",
+    "build:shared": "npm run build --workspace=packages/shared"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
